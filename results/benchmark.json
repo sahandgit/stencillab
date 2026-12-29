@@ -1,0 +1,242 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "visible_cpus": 9,
+    "affinity_cpus": 9,
+    "openblas_threads": "1",
+    "timings": "Median of warm runs; includes Python/native call and native allocations; excludes face construction and CSR setup."
+  },
+  "convergence": [
+    {
+      "n": 15,
+      "h": 0.0625,
+      "relative_l2_error": 0.01098931492069172
+    },
+    {
+      "n": 31,
+      "h": 0.03125,
+      "relative_l2_error": 0.0027349548325213626
+    },
+    {
+      "n": 63,
+      "h": 0.015625,
+      "relative_l2_error": 0.0006829683937782526
+    },
+    {
+      "n": 127,
+      "h": 0.0078125,
+      "relative_l2_error": 0.00017069400137378546
+    }
+  ],
+  "profiling": [
+    {
+      "n": 32,
+      "backend": "SciPy CSR",
+      "threads": 1,
+      "seconds": 0.02442533649991674,
+      "samples": [
+        0.027349520999905508,
+        0.02150115199992797
+      ],
+      "iterations": 115,
+      "relative_residual": 9.399588588470584e-09,
+      "relative_solution_error": 0.0
+    },
+    {
+      "n": 32,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 1,
+      "seconds": 0.0031002810000018144,
+      "samples": [
+        0.0034672369999952934,
+        0.0027333250000083353
+      ],
+      "iterations": 115,
+      "relative_residual": 9.399588159555417e-09,
+      "relative_solution_error": 9.834448679538831e-16
+    },
+    {
+      "n": 32,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 2,
+      "seconds": 0.01439836200006539,
+      "samples": [
+        0.004412974000047143,
+        0.024383750000083637
+      ],
+      "iterations": 115,
+      "relative_residual": 9.399588482573787e-09,
+      "relative_solution_error": 4.618061146824435e-16
+    },
+    {
+      "n": 64,
+      "backend": "SciPy CSR",
+      "threads": 1,
+      "seconds": 0.08850787049999553,
+      "samples": [
+        0.07137284299994917,
+        0.1056428980000419
+      ],
+      "iterations": 226,
+      "relative_residual": 8.924133448202399e-09,
+      "relative_solution_error": 0.0
+    },
+    {
+      "n": 64,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 1,
+      "seconds": 0.02764490649997242,
+      "samples": [
+        0.030040364999990743,
+        0.0252494479999541
+      ],
+      "iterations": 226,
+      "relative_residual": 8.924134309720968e-09,
+      "relative_solution_error": 1.8125220564435497e-15
+    },
+    {
+      "n": 64,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 2,
+      "seconds": 0.022992493000003833,
+      "samples": [
+        0.015474147999952947,
+        0.03051083800005472
+      ],
+      "iterations": 226,
+      "relative_residual": 8.924133355444453e-09,
+      "relative_solution_error": 1.2654162906685995e-15
+    },
+    {
+      "n": 128,
+      "backend": "SciPy CSR",
+      "threads": 1,
+      "seconds": 0.07564085050000813,
+      "samples": [
+        0.0775842069999726,
+        0.07369749400004366
+      ],
+      "iterations": 434,
+      "relative_residual": 9.509720802942233e-09,
+      "relative_solution_error": 0.0
+    },
+    {
+      "n": 128,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 1,
+      "seconds": 0.055938468500016825,
+      "samples": [
+        0.057135064000021885,
+        0.054741873000011765
+      ],
+      "iterations": 434,
+      "relative_residual": 9.509721011549858e-09,
+      "relative_solution_error": 6.859606571779085e-15
+    },
+    {
+      "n": 128,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 2,
+      "seconds": 0.2570494484999699,
+      "samples": [
+        0.2132142919999751,
+        0.3008846049999647
+      ],
+      "iterations": 434,
+      "relative_residual": 9.509720126097867e-09,
+      "relative_solution_error": 6.5925970818661124e-15
+    },
+    {
+      "n": 256,
+      "backend": "SciPy CSR",
+      "threads": 1,
+      "seconds": 0.7271051394999972,
+      "samples": [
+        0.8204135910000332,
+        0.6337966879999613
+      ],
+      "iterations": 872,
+      "relative_residual": 9.65505969566745e-09,
+      "relative_solution_error": 0.0
+    },
+    {
+      "n": 256,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 1,
+      "seconds": 0.559920770500014,
+      "samples": [
+        0.6447307770000634,
+        0.47511076399996455
+      ],
+      "iterations": 872,
+      "relative_residual": 9.655060196802367e-09,
+      "relative_solution_error": 4.7028789615060686e-15
+    },
+    {
+      "n": 256,
+      "backend": "C++ OpenMP matrix-free",
+      "threads": 2,
+      "seconds": 0.4614034559999709,
+      "samples": [
+        0.4175468959999762,
+        0.5052600159999656
+      ],
+      "iterations": 872,
+      "relative_residual": 9.655059611136406e-09,
+      "relative_solution_error": 5.524113613036286e-15
+    }
+  ],
+  "preconditioning": [
+    {
+      "contrast": 1,
+      "jacobi": false,
+      "iterations": 89,
+      "relative_residual": 9.286572997095508e-09
+    },
+    {
+      "contrast": 1,
+      "jacobi": true,
+      "iterations": 89,
+      "relative_residual": 9.286574868306971e-09
+    },
+    {
+      "contrast": 10,
+      "jacobi": false,
+      "iterations": 234,
+      "relative_residual": 9.386032206779302e-09
+    },
+    {
+      "contrast": 10,
+      "jacobi": true,
+      "iterations": 141,
+      "relative_residual": 8.554784620495023e-09
+    },
+    {
+      "contrast": 100,
+      "jacobi": false,
+      "iterations": 477,
+      "relative_residual": 9.732249838761294e-09
+    },
+    {
+      "contrast": 100,
+      "jacobi": true,
+      "iterations": 139,
+      "relative_residual": 9.227910511480912e-09
+    },
+    {
+      "contrast": 1000,
+      "jacobi": false,
+      "iterations": 1101,
+      "relative_residual": 7.786238711990537e-09
+    },
+    {
+      "contrast": 1000,
+      "jacobi": true,
+      "iterations": 134,
+      "relative_residual": 8.702993471862311e-09
+    }
+  ]
+}
